@@ -4,7 +4,7 @@
 <p>
   🔹 Atualmente no 4º semestre de <strong>Análise e Desenvolvimento de Sistemas (Fatec)</strong>.
   <br>
-  🔹 Foco total em <strong>Back-end</strong> com <strong>PHP (Laravel)</strong> e <strong>Java (POO)</strong>.
+  🔹 Foco total em <strong>Back-end</strong> com <strong>Java</strong> com <strong>Spring Boot </strong>.
   <br>
   🔹 Desenvolvedor Back-end no projeto educacional <strong>SGE</strong> (Fatec).
   <br>
