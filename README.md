@@ -2,7 +2,7 @@
 <p>Desenvolvedor em formação e técnico em Nutrição e Dietética, unindo tecnologia e lógica para criar soluções eficientes.</p>
 
 <p>
-  🔹 Atualmente no 3º semestre de <strong>Análise e Desenvolvimento de Sistemas (Fatec)</strong>.
+  🔹 Atualmente no 4º semestre de <strong>Análise e Desenvolvimento de Sistemas (Fatec)</strong>.
   <br>
   🔹 Foco total em <strong>Back-end</strong> com <strong>PHP (Laravel)</strong> e <strong>Java (POO)</strong>.
   <br>
